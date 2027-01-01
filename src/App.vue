@@ -53,7 +53,7 @@ function sanitize(str: string): string {
     return '';
   }
   return normalizeSync(str)
-    .replace(/[-''']/g, ' ')
+    .replace(/[-'‘’]/g, ' ')
     .replace(/[.*?!]/g, '')
     .toUpperCase()
     .trim();
@@ -61,7 +61,7 @@ function sanitize(str: string): string {
 
 function getCachedNormalized(value: string): string {
   if (!normalizeCache.value[value]) {
-    normalizeCache.value[value] = normalizeSync(value);
+    normalizeCache.value[value] = sanitize(value);
   }
   return normalizeCache.value[value];
 }
@@ -74,8 +74,7 @@ const countryListComputed = computed(() => {
     if (!v) {
       return false;
     }
-    const normalized = getCachedNormalized(v);
-    return normalized?.toLowerCase().includes(normalizedCountry.value.toLowerCase());
+    return getCachedNormalized(v).includes(normalizedCountry.value);
   });
 });
 
@@ -84,8 +83,7 @@ const capitalListComputed = computed(() => {
     if (!v) {
       return false;
     }
-    const normalized = getCachedNormalized(v);
-    return normalized?.toLowerCase().includes(normalizedCapital.value.toLowerCase());
+    return getCachedNormalized(v).includes(normalizedCapital.value);
   });
 });
 
