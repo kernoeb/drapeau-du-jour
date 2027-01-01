@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 @plugin "daisyui";
 
 /* Solid colours: a see-through border overlaps itself at rounded corners and looks blurred in Chrome */
@@ -29,7 +29,7 @@
 
 html,
 body {
-  font-family: "Raleway", sans-serif;
+  font-family: 'Raleway', sans-serif;
 }
 
 /* Every size is in rem, so this scales the whole page by 110% on wide screens */
@@ -40,11 +40,11 @@ body {
 }
 
 #app {
-  font-family: "Raleway", sans-serif;
+  font-family: 'Raleway', sans-serif;
 }
 
 .title-text {
-  font-family: "Fugaz One", serif;
+  font-family: 'Fugaz One', serif;
   font-size: 118px;
   /* Drawn under the flag fill, so white parts of a flag keep a dark edge */
   stroke: #1f2026;

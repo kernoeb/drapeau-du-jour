@@ -4,14 +4,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "bun run typecheck && vite build",
+    "build": "vite build",
     "build:server": "bun compile server/app.ts --minify --trim --disallow-code-generation-from-strings=strict --outfile server/ddj",
     "dev": "vite",
     "dev-server": "PORT=7059 bun --watch server/app.ts",
-    "lint": "eslint src server",
+    "fmt": "bun fmt --no-script",
+    "lint": "bun lint --no-script --type-aware",
     "preview": "vite preview",
     "server": "bun server/app.ts",
-    "typecheck": "vue-tsc --noEmit && tsc -p tsconfig.node.json"
+    "typecheck": "bun check --runExternalCode && bun check -p tsconfig.node.json"
   },
   "dependencies": {
     "@vueuse/core": "15.1.0",
@@ -22,19 +23,22 @@
     "vue": "3.5.49"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "11.0.0",
     "@tailwindcss/vite": "4.3.5",
+    "@tsparticles/engine": "4.6.0",
     "@tsparticles/vue3": "4.6.0",
+    "@typescript/native": "npm:typescript@7.1.2",
     "@vitejs/plugin-vue": "6.1.2",
+    "@vue/content-mapper": "4.0.0-alpha.22",
     "bun-types": "1.5.0",
     "crypto-browserify": "3.12.1",
     "daisyui": "5.8.3",
     "eslint": "10.17.0",
+    "eslint-plugin-vue": "10.14.0",
     "tailwindcss": "4.3.5",
     "tsparticles": "4.6.0",
     "typescript": "6.0.3",
+    "typescript-eslint": "8.79.0",
     "unplugin-fonts": "2.1.0",
-    "vite": "8.4.6",
-    "vue-tsc": "3.4.5"
+    "vite": "8.4.6"
   }
 }

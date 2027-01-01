@@ -1,0 +1,6 @@
+[fmt]
+printWidth = 120
+singleQuote = true
+# Vue needs the `;` between the statements of an event handler.
+semi = true
+sortImports = true

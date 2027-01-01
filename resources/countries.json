@@ -1,1887 +1,930 @@
 {
   "ad": {
-    "country": [
-      "Andorre"
-    ],
-    "capital": [
-      "Andorre-la-Vieille"
-    ]
+    "country": ["Andorre"],
+    "capital": ["Andorre-la-Vieille"]
   },
   "bzh": {
-    "country": [
-      "Bretagne",
-      "Breizh",
-      "Meilleure région du monde"
-    ],
-    "capital": [
-      "Rennes",
-      "Nantes"
-    ]
+    "country": ["Bretagne", "Breizh", "Meilleure région du monde"],
+    "capital": ["Rennes", "Nantes"]
   },
   "ae": {
-    "country": [
-      "Émirats Arabes Unis"
-    ],
-    "capital": [
-      "Abou Dabi"
-    ]
+    "country": ["Émirats Arabes Unis"],
+    "capital": ["Abou Dabi"]
   },
   "af": {
-    "country": [
-      "Afghanistan"
-    ],
-    "capital": [
-      "Kaboul"
-    ]
+    "country": ["Afghanistan"],
+    "capital": ["Kaboul"]
   },
   "ag": {
-    "country": [
-      "Antigua-Et-Barbuda",
-      "Antigue-et-Barbude"
-    ],
-    "capital": [
-      "Saint John's"
-    ]
+    "country": ["Antigua-Et-Barbuda", "Antigue-et-Barbude"],
+    "capital": ["Saint John's"]
   },
   "ai": {
-    "country": [
-      "Anguilla"
-    ],
-    "capital": [
-      "The Valley"
-    ]
+    "country": ["Anguilla"],
+    "capital": ["The Valley"]
   },
   "al": {
-    "country": [
-      "Albanie"
-    ],
-    "capital": [
-      "Tirana"
-    ]
+    "country": ["Albanie"],
+    "capital": ["Tirana"]
   },
   "am": {
-    "country": [
-      "Arménie"
-    ],
-    "capital": [
-      "Erevan"
-    ]
+    "country": ["Arménie"],
+    "capital": ["Erevan"]
   },
   "ao": {
-    "country": [
-      "Angola"
-    ],
-    "capital": [
-      "Luanda"
-    ]
+    "country": ["Angola"],
+    "capital": ["Luanda"]
   },
   "ar": {
-    "country": [
-      "Argentine"
-    ],
-    "capital": [
-      "Buenos Aires"
-    ]
+    "country": ["Argentine"],
+    "capital": ["Buenos Aires"]
   },
   "as": {
-    "country": [
-      "Samoa Américaines"
-    ],
-    "capital": [
-      "Pago Pago"
-    ]
+    "country": ["Samoa Américaines"],
+    "capital": ["Pago Pago"]
   },
   "at": {
-    "country": [
-      "Autriche"
-    ],
-    "capital": [
-      "Vienne"
-    ]
+    "country": ["Autriche"],
+    "capital": ["Vienne"]
   },
   "au": {
-    "country": [
-      "Australie"
-    ],
-    "capital": [
-      "Canberra"
-    ]
+    "country": ["Australie"],
+    "capital": ["Canberra"]
   },
   "aw": {
-    "country": [
-      "Aruba"
-    ],
-    "capital": [
-      "Oranjestad"
-    ]
+    "country": ["Aruba"],
+    "capital": ["Oranjestad"]
   },
   "ax": {
-    "country": [
-      "Îles Åland",
-      "Åland"
-    ],
-    "capital": [
-      "Mariehamn"
-    ]
+    "country": ["Îles Åland", "Åland"],
+    "capital": ["Mariehamn"]
   },
   "az": {
-    "country": [
-      "Azerbaïdjan"
-    ],
-    "capital": [
-      "Bakou"
-    ]
+    "country": ["Azerbaïdjan"],
+    "capital": ["Bakou"]
   },
   "ba": {
-    "country": [
-      "Bosnie-Herzégovine",
-      "Bosnie-et-Herzégovine"
-    ],
-    "capital": [
-      "Sarajevo"
-    ]
+    "country": ["Bosnie-Herzégovine", "Bosnie-et-Herzégovine"],
+    "capital": ["Sarajevo"]
   },
   "bb": {
-    "country": [
-      "Barbade"
-    ],
-    "capital": [
-      "Bridgetown"
-    ]
+    "country": ["Barbade"],
+    "capital": ["Bridgetown"]
   },
   "bd": {
-    "country": [
-      "Bangladesh"
-    ],
-    "capital": [
-      "Dacca"
-    ]
+    "country": ["Bangladesh"],
+    "capital": ["Dacca"]
   },
   "be": {
-    "country": [
-      "Belgique"
-    ],
-    "capital": [
-      "Bruxelles"
-    ]
+    "country": ["Belgique"],
+    "capital": ["Bruxelles"]
   },
   "bf": {
-    "country": [
-      "Burkina Faso"
-    ],
-    "capital": [
-      "Ouagadougou"
-    ]
+    "country": ["Burkina Faso"],
+    "capital": ["Ouagadougou"]
   },
   "bg": {
-    "country": [
-      "Bulgarie"
-    ],
-    "capital": [
-      "Sofia"
-    ]
+    "country": ["Bulgarie"],
+    "capital": ["Sofia"]
   },
   "bh": {
-    "country": [
-      "Bahreïn"
-    ],
-    "capital": [
-      "Manama"
-    ]
+    "country": ["Bahreïn"],
+    "capital": ["Manama"]
   },
   "bi": {
-    "country": [
-      "Burundi"
-    ],
-    "capital": [
-      "Gitega"
-    ]
+    "country": ["Burundi"],
+    "capital": ["Gitega"]
   },
   "bj": {
-    "country": [
-      "Bénin"
-    ],
-    "capital": [
-      "Porto-Novo"
-    ]
+    "country": ["Bénin"],
+    "capital": ["Porto-Novo"]
   },
   "bl": {
-    "country": [
-      "Saint-Barthélemy"
-    ],
-    "capital": [
-      "Gustavia"
-    ]
+    "country": ["Saint-Barthélemy"],
+    "capital": ["Gustavia"]
   },
   "bm": {
-    "country": [
-      "Bermudes",
-      "Les Bermudes"
-    ],
-    "capital": [
-      "Hamilton"
-    ]
+    "country": ["Bermudes", "Les Bermudes"],
+    "capital": ["Hamilton"]
   },
   "bn": {
-    "country": [
-      "Brunéi",
-      "Brunéi Darussalam"
-    ],
-    "capital": [
-      "Bandar Seri Begawan"
-    ]
+    "country": ["Brunéi", "Brunéi Darussalam"],
+    "capital": ["Bandar Seri Begawan"]
   },
   "bo": {
-    "country": [
-      "Bolivie"
-    ],
-    "capital": [
-      "Sucre",
-      "La Paz"
-    ]
+    "country": ["Bolivie"],
+    "capital": ["Sucre", "La Paz"]
   },
   "bq": {
-    "country": [
-      "Bonaire"
-    ],
-    "capital": [
-      "Kralendijk"
-    ]
+    "country": ["Bonaire"],
+    "capital": ["Kralendijk"]
   },
   "br": {
-    "country": [
-      "Brésil"
-    ],
-    "capital": [
-      "Brasilia"
-    ]
+    "country": ["Brésil"],
+    "capital": ["Brasilia"]
   },
   "bs": {
-    "country": [
-      "Bahamas",
-      "Les Bahamas"
-    ],
-    "capital": [
-      "Nassau"
-    ]
+    "country": ["Bahamas", "Les Bahamas"],
+    "capital": ["Nassau"]
   },
   "bt": {
-    "country": [
-      "Bhoutan"
-    ],
-    "capital": [
-      "Thimphou"
-    ]
+    "country": ["Bhoutan"],
+    "capital": ["Thimphou"]
   },
   "bw": {
-    "country": [
-      "Botswana"
-    ],
-    "capital": [
-      "Gaborone"
-    ]
+    "country": ["Botswana"],
+    "capital": ["Gaborone"]
   },
   "by": {
-    "country": [
-      "Biélorussie",
-      "Bélarus"
-    ],
-    "capital": [
-      "Minsk"
-    ]
+    "country": ["Biélorussie", "Bélarus"],
+    "capital": ["Minsk"]
   },
   "bz": {
-    "country": [
-      "Belize"
-    ],
-    "capital": [
-      "Belmopan"
-    ]
+    "country": ["Belize"],
+    "capital": ["Belmopan"]
   },
   "ca": {
-    "country": [
-      "Canada"
-    ],
-    "capital": [
-      "Ottawa"
-    ]
+    "country": ["Canada"],
+    "capital": ["Ottawa"]
   },
   "cc": {
-    "country": [
-      "Îles Cocos",
-      "Cocos Islands"
-    ],
-    "capital": [
-      "West Island"
-    ]
+    "country": ["Îles Cocos", "Cocos Islands"],
+    "capital": ["West Island"]
   },
   "cd": {
-    "country": [
-      "Congo-Kinshasa",
-      "République démocratique du Congo"
-    ],
-    "capital": [
-      "Kinshasa"
-    ]
+    "country": ["Congo-Kinshasa", "République démocratique du Congo"],
+    "capital": ["Kinshasa"]
   },
   "cf": {
-    "country": [
-      "République Centrafricaine"
-    ],
-    "capital": [
-      "Bangui"
-    ]
+    "country": ["République Centrafricaine"],
+    "capital": ["Bangui"]
   },
   "cg": {
-    "country": [
-      "Congo-Brazzaville",
-      "République du Congo"
-    ],
-    "capital": [
-      "Brazzaville"
-    ]
+    "country": ["Congo-Brazzaville", "République du Congo"],
+    "capital": ["Brazzaville"]
   },
   "ch": {
-    "country": [
-      "Suisse"
-    ],
-    "capital": [
-      "Berne"
-    ]
+    "country": ["Suisse"],
+    "capital": ["Berne"]
   },
   "ci": {
-    "country": [
-      "Côte d'Ivoire"
-    ],
-    "capital": [
-      "Yamoussoukro"
-    ]
+    "country": ["Côte d'Ivoire"],
+    "capital": ["Yamoussoukro"]
   },
   "ck": {
-    "country": [
-      "Îles Cook"
-    ],
-    "capital": [
-      "Avarua"
-    ]
+    "country": ["Îles Cook"],
+    "capital": ["Avarua"]
   },
   "cl": {
-    "country": [
-      "Chili"
-    ],
-    "capital": [
-      "Santiago"
-    ]
+    "country": ["Chili"],
+    "capital": ["Santiago"]
   },
   "cm": {
-    "country": [
-      "Cameroun"
-    ],
-    "capital": [
-      "Yaoundé"
-    ]
+    "country": ["Cameroun"],
+    "capital": ["Yaoundé"]
   },
   "cn": {
-    "country": [
-      "Chine"
-    ],
-    "capital": [
-      "Pékin",
-      "Beijing"
-    ]
+    "country": ["Chine"],
+    "capital": ["Pékin", "Beijing"]
   },
   "co": {
-    "country": [
-      "Colombie"
-    ],
-    "capital": [
-      "Bogota"
-    ]
+    "country": ["Colombie"],
+    "capital": ["Bogota"]
   },
   "cr": {
-    "country": [
-      "Costa Rica"
-    ],
-    "capital": [
-      "San José"
-    ]
+    "country": ["Costa Rica"],
+    "capital": ["San José"]
   },
   "cu": {
-    "country": [
-      "Cuba"
-    ],
-    "capital": [
-      "La Havane"
-    ]
+    "country": ["Cuba"],
+    "capital": ["La Havane"]
   },
   "cv": {
-    "country": [
-      "Cap-Vert"
-    ],
-    "capital": [
-      "Praia"
-    ]
+    "country": ["Cap-Vert"],
+    "capital": ["Praia"]
   },
   "cw": {
-    "country": [
-      "Curaçao"
-    ],
-    "capital": [
-      "Willemstad"
-    ]
+    "country": ["Curaçao"],
+    "capital": ["Willemstad"]
   },
   "cx": {
-    "country": [
-      "Île Christmas"
-    ],
-    "capital": [
-      "Flying Fish Cove"
-    ]
+    "country": ["Île Christmas"],
+    "capital": ["Flying Fish Cove"]
   },
   "cy": {
-    "country": [
-      "Chypre"
-    ],
-    "capital": [
-      "Nicosie"
-    ]
+    "country": ["Chypre"],
+    "capital": ["Nicosie"]
   },
   "cz": {
-    "country": [
-      "Tchéquie",
-      "République tchèque"
-    ],
-    "capital": [
-      "Prague"
-    ]
+    "country": ["Tchéquie", "République tchèque"],
+    "capital": ["Prague"]
   },
   "de": {
-    "country": [
-      "Allemagne"
-    ],
-    "capital": [
-      "Berlin"
-    ]
+    "country": ["Allemagne"],
+    "capital": ["Berlin"]
   },
   "dj": {
-    "country": [
-      "Djibouti"
-    ],
-    "capital": [
-      "Djibouti"
-    ]
+    "country": ["Djibouti"],
+    "capital": ["Djibouti"]
   },
   "dk": {
-    "country": [
-      "Danemark",
-      "Royaume du Danemark"
-    ],
-    "capital": [
-      "Copenhague"
-    ]
+    "country": ["Danemark", "Royaume du Danemark"],
+    "capital": ["Copenhague"]
   },
   "dm": {
-    "country": [
-      "Dominique"
-    ],
-    "capital": [
-      "Roseau"
-    ]
+    "country": ["Dominique"],
+    "capital": ["Roseau"]
   },
   "do": {
-    "country": [
-      "République dominicaine"
-    ],
-    "capital": [
-      "Saint-Domingue"
-    ]
+    "country": ["République dominicaine"],
+    "capital": ["Saint-Domingue"]
   },
   "dz": {
-    "country": [
-      "Algérie"
-    ],
-    "capital": [
-      "Alger"
-    ]
+    "country": ["Algérie"],
+    "capital": ["Alger"]
   },
   "ec": {
-    "country": [
-      "Équateur"
-    ],
-    "capital": [
-      "Quito"
-    ]
+    "country": ["Équateur"],
+    "capital": ["Quito"]
   },
   "ee": {
-    "country": [
-      "Estonie"
-    ],
-    "capital": [
-      "Tallinn"
-    ]
+    "country": ["Estonie"],
+    "capital": ["Tallinn"]
   },
   "eg": {
-    "country": [
-      "Égypte"
-    ],
-    "capital": [
-      "Le Caire"
-    ]
+    "country": ["Égypte"],
+    "capital": ["Le Caire"]
   },
   "eh": {
-    "country": [
-      "Sahara Occidental"
-    ],
-    "capital": [
-      "Laâyoune"
-    ]
+    "country": ["Sahara Occidental"],
+    "capital": ["Laâyoune"]
   },
   "er": {
-    "country": [
-      "Érythrée"
-    ],
-    "capital": [
-      "Asmara"
-    ]
+    "country": ["Érythrée"],
+    "capital": ["Asmara"]
   },
   "es": {
-    "country": [
-      "Espagne"
-    ],
-    "capital": [
-      "Madrid"
-    ]
+    "country": ["Espagne"],
+    "capital": ["Madrid"]
   },
   "et": {
-    "country": [
-      "Éthiopie"
-    ],
-    "capital": [
-      "Addis-Abeba"
-    ]
+    "country": ["Éthiopie"],
+    "capital": ["Addis-Abeba"]
   },
   "fi": {
-    "country": [
-      "Finlande"
-    ],
-    "capital": [
-      "Helsinki"
-    ]
+    "country": ["Finlande"],
+    "capital": ["Helsinki"]
   },
   "fj": {
-    "country": [
-      "Fidji"
-    ],
-    "capital": [
-      "Suva"
-    ]
+    "country": ["Fidji"],
+    "capital": ["Suva"]
   },
   "fk": {
-    "country": [
-      "Îles Malouines",
-      "Îles Falkland"
-    ],
-    "capital": [
-      "Port Stanley"
-    ]
+    "country": ["Îles Malouines", "Îles Falkland"],
+    "capital": ["Port Stanley"]
   },
   "fm": {
-    "country": [
-      "Micronésie",
-      "États fédérés de Micronésie"
-    ],
-    "capital": [
-      "Palikir"
-    ]
+    "country": ["Micronésie", "États fédérés de Micronésie"],
+    "capital": ["Palikir"]
   },
   "fo": {
-    "country": [
-      "Îles Féroé"
-    ],
-    "capital": [
-      "Tórshavn"
-    ]
+    "country": ["Îles Féroé"],
+    "capital": ["Tórshavn"]
   },
   "fr": {
-    "country": [
-      "France"
-    ],
-    "capital": [
-      "Paris"
-    ]
+    "country": ["France"],
+    "capital": ["Paris"]
   },
   "ga": {
-    "country": [
-      "Gabon"
-    ],
-    "capital": [
-      "Libreville"
-    ]
+    "country": ["Gabon"],
+    "capital": ["Libreville"]
   },
   "gb": {
-    "country": [
-      "Royaume-Uni"
-    ],
-    "capital": [
-      "Londres"
-    ]
+    "country": ["Royaume-Uni"],
+    "capital": ["Londres"]
   },
   "gd": {
-    "country": [
-      "Grenade"
-    ],
-    "capital": [
-      "Saint-Georges"
-    ]
+    "country": ["Grenade"],
+    "capital": ["Saint-Georges"]
   },
   "ge": {
-    "country": [
-      "Géorgie"
-    ],
-    "capital": [
-      "Tbilissi"
-    ]
+    "country": ["Géorgie"],
+    "capital": ["Tbilissi"]
   },
   "gg": {
-    "country": [
-      "Guernesey"
-    ],
-    "capital": [
-      "Saint-Pierre-Port"
-    ]
+    "country": ["Guernesey"],
+    "capital": ["Saint-Pierre-Port"]
   },
   "gh": {
-    "country": [
-      "Ghana"
-    ],
-    "capital": [
-      "Accra"
-    ]
+    "country": ["Ghana"],
+    "capital": ["Accra"]
   },
   "gi": {
-    "country": [
-      "Gibraltar"
-    ],
-    "capital": [
-      "Gibraltar"
-    ]
+    "country": ["Gibraltar"],
+    "capital": ["Gibraltar"]
   },
   "gl": {
-    "country": [
-      "Groenland"
-    ],
-    "capital": [
-      "Nuuk"
-    ]
+    "country": ["Groenland"],
+    "capital": ["Nuuk"]
   },
   "gm": {
-    "country": [
-      "Gambie"
-    ],
-    "capital": [
-      "Banjul"
-    ]
+    "country": ["Gambie"],
+    "capital": ["Banjul"]
   },
   "gn": {
-    "country": [
-      "Guinée"
-    ],
-    "capital": [
-      "Conakry"
-    ]
+    "country": ["Guinée"],
+    "capital": ["Conakry"]
   },
   "gp": {
-    "country": [
-      "Guadeloupe"
-    ],
-    "capital": [
-      "Basse-Terre"
-    ]
+    "country": ["Guadeloupe"],
+    "capital": ["Basse-Terre"]
   },
   "gq": {
-    "country": [
-      "Guinée équatoriale"
-    ],
-    "capital": [
-      "Malabo"
-    ]
+    "country": ["Guinée équatoriale"],
+    "capital": ["Malabo"]
   },
   "gr": {
-    "country": [
-      "Grèce"
-    ],
-    "capital": [
-      "Athènes"
-    ]
+    "country": ["Grèce"],
+    "capital": ["Athènes"]
   },
   "gt": {
-    "country": [
-      "Guatemala"
-    ],
-    "capital": [
-      "Guatemala"
-    ]
+    "country": ["Guatemala"],
+    "capital": ["Guatemala"]
   },
   "gu": {
-    "country": [
-      "Guam"
-    ],
-    "capital": [
-      "Hagåtña"
-    ]
+    "country": ["Guam"],
+    "capital": ["Hagåtña"]
   },
   "gw": {
-    "country": [
-      "Guinée-Bissau"
-    ],
-    "capital": [
-      "Bissau"
-    ]
+    "country": ["Guinée-Bissau"],
+    "capital": ["Bissau"]
   },
   "gy": {
-    "country": [
-      "Guyana"
-    ],
-    "capital": [
-      "Georgetown"
-    ]
+    "country": ["Guyana"],
+    "capital": ["Georgetown"]
   },
   "hn": {
-    "country": [
-      "Honduras"
-    ],
-    "capital": [
-      "Tegucigalpa"
-    ]
+    "country": ["Honduras"],
+    "capital": ["Tegucigalpa"]
   },
   "hr": {
-    "country": [
-      "Croatie"
-    ],
-    "capital": [
-      "Zagreb"
-    ]
+    "country": ["Croatie"],
+    "capital": ["Zagreb"]
   },
   "ht": {
-    "country": [
-      "Haïti"
-    ],
-    "capital": [
-      "Port-au-Prince"
-    ]
+    "country": ["Haïti"],
+    "capital": ["Port-au-Prince"]
   },
   "hu": {
-    "country": [
-      "Hongrie"
-    ],
-    "capital": [
-      "Budapest"
-    ]
+    "country": ["Hongrie"],
+    "capital": ["Budapest"]
   },
   "id": {
-    "country": [
-      "Indonésie"
-    ],
-    "capital": [
-      "Jakarta"
-    ]
+    "country": ["Indonésie"],
+    "capital": ["Jakarta"]
   },
   "ie": {
-    "country": [
-      "Irlande"
-    ],
-    "capital": [
-      "Dublin"
-    ]
+    "country": ["Irlande"],
+    "capital": ["Dublin"]
   },
   "il": {
-    "country": [
-      "Israël"
-    ],
-    "capital": [
-      "Jérusalem"
-    ]
+    "country": ["Israël"],
+    "capital": ["Jérusalem"]
   },
   "im": {
-    "country": [
-      "Île de Man"
-    ],
-    "capital": [
-      "Douglas"
-    ]
+    "country": ["Île de Man"],
+    "capital": ["Douglas"]
   },
   "in": {
-    "country": [
-      "Inde"
-    ],
-    "capital": [
-      "New Delhi"
-    ]
+    "country": ["Inde"],
+    "capital": ["New Delhi"]
   },
   "iq": {
-    "country": [
-      "Irak"
-    ],
-    "capital": [
-      "Bagdad"
-    ]
+    "country": ["Irak"],
+    "capital": ["Bagdad"]
   },
   "ir": {
-    "country": [
-      "Iran"
-    ],
-    "capital": [
-      "Téhéran"
-    ]
+    "country": ["Iran"],
+    "capital": ["Téhéran"]
   },
   "is": {
-    "country": [
-      "Islande"
-    ],
-    "capital": [
-      "Reykjavik"
-    ]
+    "country": ["Islande"],
+    "capital": ["Reykjavik"]
   },
   "it": {
-    "country": [
-      "Italie"
-    ],
-    "capital": [
-      "Rome"
-    ]
+    "country": ["Italie"],
+    "capital": ["Rome"]
   },
   "je": {
-    "country": [
-      "Jersey"
-    ],
-    "capital": [
-      "Saint-Helier"
-    ]
+    "country": ["Jersey"],
+    "capital": ["Saint-Helier"]
   },
   "jm": {
-    "country": [
-      "Jamaïque"
-    ],
-    "capital": [
-      "Kingston"
-    ]
+    "country": ["Jamaïque"],
+    "capital": ["Kingston"]
   },
   "jo": {
-    "country": [
-      "Jordanie"
-    ],
-    "capital": [
-      "Amman"
-    ]
+    "country": ["Jordanie"],
+    "capital": ["Amman"]
   },
   "jp": {
-    "country": [
-      "Japon"
-    ],
-    "capital": [
-      "Tokyo"
-    ]
+    "country": ["Japon"],
+    "capital": ["Tokyo"]
   },
   "ke": {
-    "country": [
-      "Kenya"
-    ],
-    "capital": [
-      "Nairobi"
-    ]
+    "country": ["Kenya"],
+    "capital": ["Nairobi"]
   },
   "kg": {
-    "country": [
-      "Kirghizistan"
-    ],
-    "capital": [
-      "Bichkek"
-    ]
+    "country": ["Kirghizistan"],
+    "capital": ["Bichkek"]
   },
   "kh": {
-    "country": [
-      "Cambodge"
-    ],
-    "capital": [
-      "Phnom Penh"
-    ]
+    "country": ["Cambodge"],
+    "capital": ["Phnom Penh"]
   },
   "ki": {
-    "country": [
-      "Kiribati"
-    ],
-    "capital": [
-      "Tarawa-Sud"
-    ]
+    "country": ["Kiribati"],
+    "capital": ["Tarawa-Sud"]
   },
   "km": {
-    "country": [
-      "Comores"
-    ],
-    "capital": [
-      "Moroni"
-    ]
+    "country": ["Comores"],
+    "capital": ["Moroni"]
   },
   "kn": {
-    "country": [
-      "Saint-Christophe-et-Niévès",
-      "Saint-Kitts-et-Nevis",
-      "Fédération de Saint-Christophe-et-Niévès"
-    ],
-    "capital": [
-      "Basseterre"
-    ]
+    "country": ["Saint-Christophe-et-Niévès", "Saint-Kitts-et-Nevis", "Fédération de Saint-Christophe-et-Niévès"],
+    "capital": ["Basseterre"]
   },
   "kp": {
-    "country": [
-      "Corée du Nord"
-    ],
-    "capital": [
-      "Pyongyang"
-    ]
+    "country": ["Corée du Nord"],
+    "capital": ["Pyongyang"]
   },
   "kr": {
-    "country": [
-      "Corée du Sud"
-    ],
-    "capital": [
-      "Séoul"
-    ]
+    "country": ["Corée du Sud"],
+    "capital": ["Séoul"]
   },
   "kw": {
-    "country": [
-      "Koweït"
-    ],
-    "capital": [
-      "Koweït"
-    ]
+    "country": ["Koweït"],
+    "capital": ["Koweït"]
   },
   "ky": {
-    "country": [
-      "Îles Caïmans"
-    ],
-    "capital": [
-      "George Town"
-    ]
+    "country": ["Îles Caïmans"],
+    "capital": ["George Town"]
   },
   "kz": {
-    "country": [
-      "Kazakhstan"
-    ],
-    "capital": [
-      "Noursoultan"
-    ]
+    "country": ["Kazakhstan"],
+    "capital": ["Noursoultan"]
   },
   "la": {
-    "country": [
-      "Laos"
-    ],
-    "capital": [
-      "Vientiane"
-    ]
+    "country": ["Laos"],
+    "capital": ["Vientiane"]
   },
   "lb": {
-    "country": [
-      "Liban"
-    ],
-    "capital": [
-      "Beyrouth"
-    ]
+    "country": ["Liban"],
+    "capital": ["Beyrouth"]
   },
   "lc": {
-    "country": [
-      "Sainte-Lucie"
-    ],
-    "capital": [
-      "Castries"
-    ]
+    "country": ["Sainte-Lucie"],
+    "capital": ["Castries"]
   },
   "li": {
-    "country": [
-      "Liechtenstein"
-    ],
-    "capital": [
-      "Vaduz"
-    ]
+    "country": ["Liechtenstein"],
+    "capital": ["Vaduz"]
   },
   "lk": {
-    "country": [
-      "Sri Lanka"
-    ],
-    "capital": [
-      "Sri Jayawardenapura",
-      "Sri Jayawardenapura Kotte"
-    ]
+    "country": ["Sri Lanka"],
+    "capital": ["Sri Jayawardenapura", "Sri Jayawardenapura Kotte"]
   },
   "lr": {
-    "country": [
-      "Libéria"
-    ],
-    "capital": [
-      "Monrovia"
-    ]
+    "country": ["Libéria"],
+    "capital": ["Monrovia"]
   },
   "ls": {
-    "country": [
-      "Lesotho"
-    ],
-    "capital": [
-      "Maseru"
-    ]
+    "country": ["Lesotho"],
+    "capital": ["Maseru"]
   },
   "lt": {
-    "country": [
-      "Lituanie"
-    ],
-    "capital": [
-      "Vilnius"
-    ]
+    "country": ["Lituanie"],
+    "capital": ["Vilnius"]
   },
   "lu": {
-    "country": [
-      "Luxembourg"
-    ],
-    "capital": [
-      "Luxembourg"
-    ]
+    "country": ["Luxembourg"],
+    "capital": ["Luxembourg"]
   },
   "lv": {
-    "country": [
-      "Lettonie"
-    ],
-    "capital": [
-      "Riga"
-    ]
+    "country": ["Lettonie"],
+    "capital": ["Riga"]
   },
   "ly": {
-    "country": [
-      "Libye"
-    ],
-    "capital": [
-      "Tripoli"
-    ]
+    "country": ["Libye"],
+    "capital": ["Tripoli"]
   },
   "ma": {
-    "country": [
-      "Maroc"
-    ],
-    "capital": [
-      "Rabat"
-    ]
+    "country": ["Maroc"],
+    "capital": ["Rabat"]
   },
   "mc": {
-    "country": [
-      "Monaco"
-    ],
-    "capital": [
-      "Monaco"
-    ]
+    "country": ["Monaco"],
+    "capital": ["Monaco"]
   },
   "md": {
-    "country": [
-      "Moldavie"
-    ],
-    "capital": [
-      "Chisinau"
-    ]
+    "country": ["Moldavie"],
+    "capital": ["Chisinau"]
   },
   "me": {
-    "country": [
-      "Monténégro"
-    ],
-    "capital": [
-      "Podgorica"
-    ]
+    "country": ["Monténégro"],
+    "capital": ["Podgorica"]
   },
   "mg": {
-    "country": [
-      "Madagascar"
-    ],
-    "capital": [
-      "Antananarivo"
-    ]
+    "country": ["Madagascar"],
+    "capital": ["Antananarivo"]
   },
   "mh": {
-    "country": [
-      "Îles Marshall",
-      "Les Marshall"
-    ],
-    "capital": [
-      "Delap-Uliga-Darrit",
-      "Majuro"
-    ]
+    "country": ["Îles Marshall", "Les Marshall"],
+    "capital": ["Delap-Uliga-Darrit", "Majuro"]
   },
   "mk": {
-    "country": [
-      "Macédoine Du Nord"
-    ],
-    "capital": [
-      "Skopje"
-    ]
+    "country": ["Macédoine Du Nord"],
+    "capital": ["Skopje"]
   },
   "ml": {
-    "country": [
-      "Mali"
-    ],
-    "capital": [
-      "Bamako"
-    ]
+    "country": ["Mali"],
+    "capital": ["Bamako"]
   },
   "mm": {
-    "country": [
-      "Myanmar",
-      "Birmanie"
-    ],
-    "capital": [
-      "Naypyidaw"
-    ]
+    "country": ["Myanmar", "Birmanie"],
+    "capital": ["Naypyidaw"]
   },
   "mn": {
-    "country": [
-      "Mongolie"
-    ],
-    "capital": [
-      "Oulan-Bator"
-    ]
+    "country": ["Mongolie"],
+    "capital": ["Oulan-Bator"]
   },
   "mr": {
-    "country": [
-      "Mauritanie"
-    ],
-    "capital": [
-      "Nouakchott"
-    ]
+    "country": ["Mauritanie"],
+    "capital": ["Nouakchott"]
   },
   "mt": {
-    "country": [
-      "Malte"
-    ],
-    "capital": [
-      "La Valette"
-    ]
+    "country": ["Malte"],
+    "capital": ["La Valette"]
   },
   "mu": {
-    "country": [
-      "Maurice"
-    ],
-    "capital": [
-      "Port-Louis"
-    ]
+    "country": ["Maurice"],
+    "capital": ["Port-Louis"]
   },
   "mv": {
-    "country": [
-      "Maldives"
-    ],
-    "capital": [
-      "Malé"
-    ]
+    "country": ["Maldives"],
+    "capital": ["Malé"]
   },
   "mw": {
-    "country": [
-      "Malawi"
-    ],
-    "capital": [
-      "Lilongwe"
-    ]
+    "country": ["Malawi"],
+    "capital": ["Lilongwe"]
   },
   "mx": {
-    "country": [
-      "Mexique"
-    ],
-    "capital": [
-      "Mexico"
-    ]
+    "country": ["Mexique"],
+    "capital": ["Mexico"]
   },
   "my": {
-    "country": [
-      "Malaisie"
-    ],
-    "capital": [
-      "Territoire fédéral de Kuala Lumpur",
-      "Kuala Lumpur"
-    ]
+    "country": ["Malaisie"],
+    "capital": ["Territoire fédéral de Kuala Lumpur", "Kuala Lumpur"]
   },
   "mz": {
-    "country": [
-      "Mozambique"
-    ],
-    "capital": [
-      "Maputo"
-    ]
+    "country": ["Mozambique"],
+    "capital": ["Maputo"]
   },
   "na": {
-    "country": [
-      "Namibie"
-    ],
-    "capital": [
-      "Windhoek"
-    ]
+    "country": ["Namibie"],
+    "capital": ["Windhoek"]
   },
   "ne": {
-    "country": [
-      "Niger"
-    ],
-    "capital": [
-      "Niamey"
-    ]
+    "country": ["Niger"],
+    "capital": ["Niamey"]
   },
   "nf": {
-    "country": [
-      "Île Norfolk"
-    ],
-    "capital": [
-      "Kingston"
-    ]
+    "country": ["Île Norfolk"],
+    "capital": ["Kingston"]
   },
   "ng": {
-    "country": [
-      "Nigéria"
-    ],
-    "capital": [
-      "Abuja"
-    ]
+    "country": ["Nigéria"],
+    "capital": ["Abuja"]
   },
   "ni": {
-    "country": [
-      "Nicaragua"
-    ],
-    "capital": [
-      "Managua"
-    ]
+    "country": ["Nicaragua"],
+    "capital": ["Managua"]
   },
   "nl": {
-    "country": [
-      "Pays-Bas"
-    ],
-    "capital": [
-      "Amsterdam"
-    ]
+    "country": ["Pays-Bas"],
+    "capital": ["Amsterdam"]
   },
   "no": {
-    "country": [
-      "Norvège"
-    ],
-    "capital": [
-      "Oslo"
-    ]
+    "country": ["Norvège"],
+    "capital": ["Oslo"]
   },
   "np": {
-    "country": [
-      "Népal"
-    ],
-    "capital": [
-      "Katmandou"
-    ]
+    "country": ["Népal"],
+    "capital": ["Katmandou"]
   },
   "nr": {
-    "country": [
-      "Nauru"
-    ],
-    "capital": [
-      "Yaren"
-    ]
+    "country": ["Nauru"],
+    "capital": ["Yaren"]
   },
   "nu": {
-    "country": [
-      "Niue"
-    ],
-    "capital": [
-      "Alofi"
-    ]
+    "country": ["Niue"],
+    "capital": ["Alofi"]
   },
   "nz": {
-    "country": [
-      "Nouvelle-Zélande"
-    ],
-    "capital": [
-      "Wellington"
-    ]
+    "country": ["Nouvelle-Zélande"],
+    "capital": ["Wellington"]
   },
   "om": {
-    "country": [
-      "Oman"
-    ],
-    "capital": [
-      "Mascate"
-    ]
+    "country": ["Oman"],
+    "capital": ["Mascate"]
   },
   "pa": {
-    "country": [
-      "Panama"
-    ],
-    "capital": [
-      "Panama"
-    ]
+    "country": ["Panama"],
+    "capital": ["Panama"]
   },
   "pe": {
-    "country": [
-      "Pérou"
-    ],
-    "capital": [
-      "Lima"
-    ]
+    "country": ["Pérou"],
+    "capital": ["Lima"]
   },
   "pf": {
-    "country": [
-      "Polynésie Française"
-    ],
-    "capital": [
-      "Papeete"
-    ]
+    "country": ["Polynésie Française"],
+    "capital": ["Papeete"]
   },
   "pg": {
-    "country": [
-      "Papouasie-Nouvelle-Guinée"
-    ],
-    "capital": [
-      "Port Moresby"
-    ]
+    "country": ["Papouasie-Nouvelle-Guinée"],
+    "capital": ["Port Moresby"]
   },
   "ph": {
-    "country": [
-      "Philippines"
-    ],
-    "capital": [
-      "Manille"
-    ]
+    "country": ["Philippines"],
+    "capital": ["Manille"]
   },
   "pk": {
-    "country": [
-      "Pakistan"
-    ],
-    "capital": [
-      "Islamabad"
-    ]
+    "country": ["Pakistan"],
+    "capital": ["Islamabad"]
   },
   "pl": {
-    "country": [
-      "Pologne"
-    ],
-    "capital": [
-      "Varsovie"
-    ]
+    "country": ["Pologne"],
+    "capital": ["Varsovie"]
   },
   "pn": {
-    "country": [
-      "Îles Pitcairn"
-    ],
-    "capital": [
-      "Adamstown"
-    ]
+    "country": ["Îles Pitcairn"],
+    "capital": ["Adamstown"]
   },
   "pr": {
-    "country": [
-      "Porto Rico"
-    ],
-    "capital": [
-      "San Juan"
-    ]
+    "country": ["Porto Rico"],
+    "capital": ["San Juan"]
   },
   "ps": {
-    "country": [
-      "Palestine"
-    ],
-    "capital": [
-      "Jérusalem-Est"
-    ]
+    "country": ["Palestine"],
+    "capital": ["Jérusalem-Est"]
   },
   "pt": {
-    "country": [
-      "Portugal"
-    ],
-    "capital": [
-      "Lisbonne"
-    ]
+    "country": ["Portugal"],
+    "capital": ["Lisbonne"]
   },
   "pw": {
-    "country": [
-      "Palaos"
-    ],
-    "capital": [
-      "Melekeok"
-    ]
+    "country": ["Palaos"],
+    "capital": ["Melekeok"]
   },
   "py": {
-    "country": [
-      "Paraguay"
-    ],
-    "capital": [
-      "Asuncion"
-    ]
+    "country": ["Paraguay"],
+    "capital": ["Asuncion"]
   },
   "qa": {
-    "country": [
-      "Qatar"
-    ],
-    "capital": [
-      "Doha"
-    ]
+    "country": ["Qatar"],
+    "capital": ["Doha"]
   },
   "re": {
-    "country": [
-      "La Réunion"
-    ],
-    "capital": [
-      "Saint-Denis"
-    ]
+    "country": ["La Réunion"],
+    "capital": ["Saint-Denis"]
   },
   "ro": {
-    "country": [
-      "Roumanie"
-    ],
-    "capital": [
-      "Bucarest"
-    ]
+    "country": ["Roumanie"],
+    "capital": ["Bucarest"]
   },
   "rs": {
-    "country": [
-      "Serbie"
-    ],
-    "capital": [
-      "Belgrade"
-    ]
+    "country": ["Serbie"],
+    "capital": ["Belgrade"]
   },
   "ru": {
-    "country": [
-      "Russie"
-    ],
-    "capital": [
-      "Moscou"
-    ]
+    "country": ["Russie"],
+    "capital": ["Moscou"]
   },
   "rw": {
-    "country": [
-      "Rwanda"
-    ],
-    "capital": [
-      "Kigali"
-    ]
+    "country": ["Rwanda"],
+    "capital": ["Kigali"]
   },
   "sa": {
-    "country": [
-      "Arabie Saoudite"
-    ],
-    "capital": [
-      "Riyad"
-    ]
+    "country": ["Arabie Saoudite"],
+    "capital": ["Riyad"]
   },
   "sb": {
-    "country": [
-      "Îles Salomon"
-    ],
-    "capital": [
-      "Honiara"
-    ]
+    "country": ["Îles Salomon"],
+    "capital": ["Honiara"]
   },
   "sc": {
-    "country": [
-      "Seychelles"
-    ],
-    "capital": [
-      "Victoria"
-    ]
+    "country": ["Seychelles"],
+    "capital": ["Victoria"]
   },
   "sd": {
-    "country": [
-      "Soudan"
-    ],
-    "capital": [
-      "Khartoum"
-    ]
+    "country": ["Soudan"],
+    "capital": ["Khartoum"]
   },
   "se": {
-    "country": [
-      "Suède"
-    ],
-    "capital": [
-      "Stockholm"
-    ]
+    "country": ["Suède"],
+    "capital": ["Stockholm"]
   },
   "sg": {
-    "country": [
-      "Singapour"
-    ],
-    "capital": [
-      "Singapour"
-    ]
+    "country": ["Singapour"],
+    "capital": ["Singapour"]
   },
   "sh": {
-    "country": [
-      "Sainte-Hélène"
-    ],
-    "capital": [
-      "Jamestown"
-    ]
+    "country": ["Sainte-Hélène"],
+    "capital": ["Jamestown"]
   },
   "si": {
-    "country": [
-      "Slovénie"
-    ],
-    "capital": [
-      "Ljubljana"
-    ]
+    "country": ["Slovénie"],
+    "capital": ["Ljubljana"]
   },
   "sk": {
-    "country": [
-      "Slovaquie"
-    ],
-    "capital": [
-      "Bratislava"
-    ]
+    "country": ["Slovaquie"],
+    "capital": ["Bratislava"]
   },
   "sl": {
-    "country": [
-      "Sierra Leone"
-    ],
-    "capital": [
-      "Freetown"
-    ]
+    "country": ["Sierra Leone"],
+    "capital": ["Freetown"]
   },
   "sm": {
-    "country": [
-      "Saint-Marin"
-    ],
-    "capital": [
-      "Saint-Marin"
-    ]
+    "country": ["Saint-Marin"],
+    "capital": ["Saint-Marin"]
   },
   "sn": {
-    "country": [
-      "Sénégal"
-    ],
-    "capital": [
-      "Dakar"
-    ]
+    "country": ["Sénégal"],
+    "capital": ["Dakar"]
   },
   "so": {
-    "country": [
-      "Somalie"
-    ],
-    "capital": [
-      "Mogadiscio"
-    ]
+    "country": ["Somalie"],
+    "capital": ["Mogadiscio"]
   },
   "sr": {
-    "country": [
-      "Suriname"
-    ],
-    "capital": [
-      "Paramaribo"
-    ]
+    "country": ["Suriname"],
+    "capital": ["Paramaribo"]
   },
   "ss": {
-    "country": [
-      "Soudan du Sud"
-    ],
-    "capital": [
-      "Djouba"
-    ]
+    "country": ["Soudan du Sud"],
+    "capital": ["Djouba"]
   },
   "st": {
-    "country": [
-      "Sao Tomé-et-Principe"
-    ],
-    "capital": [
-      "São Tomé"
-    ]
+    "country": ["Sao Tomé-et-Principe"],
+    "capital": ["São Tomé"]
   },
   "sv": {
-    "country": [
-      "Salvador"
-    ],
-    "capital": [
-      "San Salvador"
-    ]
+    "country": ["Salvador"],
+    "capital": ["San Salvador"]
   },
   "sy": {
-    "country": [
-      "Syrie"
-    ],
-    "capital": [
-      "Damas"
-    ]
+    "country": ["Syrie"],
+    "capital": ["Damas"]
   },
   "sz": {
-    "country": [
-      "Eswatini"
-    ],
-    "capital": [
-      "Mbabane"
-    ]
+    "country": ["Eswatini"],
+    "capital": ["Mbabane"]
   },
   "tc": {
-    "country": [
-      "Îles Turques-et-Caïques"
-    ],
-    "capital": [
-      "Cockburn Town"
-    ]
+    "country": ["Îles Turques-et-Caïques"],
+    "capital": ["Cockburn Town"]
   },
   "td": {
-    "country": [
-      "Tchad"
-    ],
-    "capital": [
-      "N'Djaména"
-    ]
+    "country": ["Tchad"],
+    "capital": ["N'Djaména"]
   },
   "tg": {
-    "country": [
-      "Togo"
-    ],
-    "capital": [
-      "Lomé"
-    ]
+    "country": ["Togo"],
+    "capital": ["Lomé"]
   },
   "th": {
-    "country": [
-      "Thaïlande"
-    ],
-    "capital": [
-      "Bangkok"
-    ]
+    "country": ["Thaïlande"],
+    "capital": ["Bangkok"]
   },
   "tj": {
-    "country": [
-      "Tadjikistan"
-    ],
-    "capital": [
-      "Douchanbé"
-    ]
+    "country": ["Tadjikistan"],
+    "capital": ["Douchanbé"]
   },
   "tk": {
-    "country": [
-      "Tokelau"
-    ],
-    "capital": [
-      "Nukunonu"
-    ]
+    "country": ["Tokelau"],
+    "capital": ["Nukunonu"]
   },
   "tl": {
-    "country": [
-      "Timor Oriental"
-    ],
-    "capital": [
-      "Díli"
-    ]
+    "country": ["Timor Oriental"],
+    "capital": ["Díli"]
   },
   "tm": {
-    "country": [
-      "Turkménistan"
-    ],
-    "capital": [
-      "Achgabat"
-    ]
+    "country": ["Turkménistan"],
+    "capital": ["Achgabat"]
   },
   "tn": {
-    "country": [
-      "Tunisie"
-    ],
-    "capital": [
-      "Tunis"
-    ]
+    "country": ["Tunisie"],
+    "capital": ["Tunis"]
   },
   "to": {
-    "country": [
-      "Tonga"
-    ],
-    "capital": [
-      "Nuku'alofa"
-    ]
+    "country": ["Tonga"],
+    "capital": ["Nuku'alofa"]
   },
   "tr": {
-    "country": [
-      "Turquie"
-    ],
-    "capital": [
-      "Ankara"
-    ]
+    "country": ["Turquie"],
+    "capital": ["Ankara"]
   },
   "tt": {
-    "country": [
-      "Trinité-et-Tobago"
-    ],
-    "capital": [
-      "Port-d'Espagne"
-    ]
+    "country": ["Trinité-et-Tobago"],
+    "capital": ["Port-d'Espagne"]
   },
   "tv": {
-    "country": [
-      "Tuvalu"
-    ],
-    "capital": [
-      "Funafuti"
-    ]
+    "country": ["Tuvalu"],
+    "capital": ["Funafuti"]
   },
   "tw": {
-    "country": [
-      "Taiwan"
-    ],
-    "capital": [
-      "Taipei"
-    ]
+    "country": ["Taiwan"],
+    "capital": ["Taipei"]
   },
   "tz": {
-    "country": [
-      "Tanzanie"
-    ],
-    "capital": [
-      "Dodoma"
-    ]
+    "country": ["Tanzanie"],
+    "capital": ["Dodoma"]
   },
   "ua": {
-    "country": [
-      "Ukraine"
-    ],
-    "capital": [
-      "Kiev"
-    ]
+    "country": ["Ukraine"],
+    "capital": ["Kiev"]
   },
   "ug": {
-    "country": [
-      "Ouganda"
-    ],
-    "capital": [
-      "Kampala"
-    ]
+    "country": ["Ouganda"],
+    "capital": ["Kampala"]
   },
   "us": {
-    "country": [
-      "États-Unis"
-    ],
-    "capital": [
-      "Washington D.C.",
-      "Washington"
-    ]
+    "country": ["États-Unis"],
+    "capital": ["Washington D.C.", "Washington"]
   },
   "uy": {
-    "country": [
-      "Uruguay"
-    ],
-    "capital": [
-      "Montevideo"
-    ]
+    "country": ["Uruguay"],
+    "capital": ["Montevideo"]
   },
   "uz": {
-    "country": [
-      "Ouzbékistan"
-    ],
-    "capital": [
-      "Tachkent"
-    ]
+    "country": ["Ouzbékistan"],
+    "capital": ["Tachkent"]
   },
   "va": {
-    "country": [
-      "Vatican"
-    ],
-    "capital": [
-      "Cité du Vatican"
-    ]
+    "country": ["Vatican"],
+    "capital": ["Cité du Vatican"]
   },
   "vc": {
-    "country": [
-      "Saint-Vincent-et-les-Grenadines"
-    ],
-    "capital": [
-      "Kingstown"
-    ]
+    "country": ["Saint-Vincent-et-les-Grenadines"],
+    "capital": ["Kingstown"]
   },
   "ve": {
-    "country": [
-      "Venezuela"
-    ],
-    "capital": [
-      "Caracas"
-    ]
+    "country": ["Venezuela"],
+    "capital": ["Caracas"]
   },
   "vg": {
-    "country": [
-      "Îles Vierges Britanniques"
-    ],
-    "capital": [
-      "Road Town"
-    ]
+    "country": ["Îles Vierges Britanniques"],
+    "capital": ["Road Town"]
   },
   "vi": {
-    "country": [
-      "Îles Vierges des États-Unis"
-    ],
-    "capital": [
-      "Charlotte Amélie"
-    ]
+    "country": ["Îles Vierges des États-Unis"],
+    "capital": ["Charlotte Amélie"]
   },
   "vn": {
-    "country": [
-      "Vietnam"
-    ],
-    "capital": [
-      "Hanoï"
-    ]
+    "country": ["Vietnam"],
+    "capital": ["Hanoï"]
   },
   "vu": {
-    "country": [
-      "Vanuatu"
-    ],
-    "capital": [
-      "Port-Vila"
-    ]
+    "country": ["Vanuatu"],
+    "capital": ["Port-Vila"]
   },
   "ws": {
-    "country": [
-      "Samoa"
-    ],
-    "capital": [
-      "Apia"
-    ]
+    "country": ["Samoa"],
+    "capital": ["Apia"]
   },
   "xk": {
-    "country": [
-      "Kosovo"
-    ],
-    "capital": [
-      "Pristina"
-    ]
+    "country": ["Kosovo"],
+    "capital": ["Pristina"]
   },
   "ye": {
-    "country": [
-      "Yémen"
-    ],
-    "capital": [
-      "Sanaa"
-    ]
+    "country": ["Yémen"],
+    "capital": ["Sanaa"]
   },
   "yt": {
-    "country": [
-      "Mayotte"
-    ],
-    "capital": [
-      "Mamoudzou"
-    ]
+    "country": ["Mayotte"],
+    "capital": ["Mamoudzou"]
   },
   "za": {
-    "country": [
-      "Afrique du Sud"
-    ],
-    "capital": [
-      "Pretoria",
-      "Le Cap",
-      "Bloemfontein"
-    ]
+    "country": ["Afrique du Sud"],
+    "capital": ["Pretoria", "Le Cap", "Bloemfontein"]
   },
   "zm": {
-    "country": [
-      "Zambie"
-    ],
-    "capital": [
-      "Lusaka"
-    ]
+    "country": ["Zambie"],
+    "capital": ["Lusaka"]
   },
   "zw": {
-    "country": [
-      "Zimbabwe"
-    ],
-    "capital": [
-      "Harare"
-    ]
+    "country": ["Zimbabwe"],
+    "capital": ["Harare"]
   }
 }

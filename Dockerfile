@@ -1,12 +1,23 @@
-FROM oven/bun:1.5.0-slim@sha256:87bb0c95059d336a4f0eeb75385e4035a6027e7323ac0d91587c2fa83e44123d AS build
+FROM oven/bun:1.5.0-slim@sha256:87bb0c95059d336a4f0eeb75385e4035a6027e7323ac0d91587c2fa83e44123d AS install
 LABEL maintainer="kernoeb <kernoeb@protonmail.com>"
 
 WORKDIR /app
 
 # Cache packages
-COPY package.json bun.lock ./
+COPY package.json bun.lock bunfig.toml ./
 RUN bun install --frozen-lockfile
 
+
+##########################################################
+FROM install AS check
+# The type check of the .vue files needs the real Node: here, `node` is Bun (oven-sh/bun#39747)
+COPY --from=node:24.24.0-slim /usr/local/bin/node /usr/local/bin/node
+COPY . .
+RUN bun run fmt --check && bun run lint && bun run typecheck
+
+
+##########################################################
+FROM install AS build
 COPY src/ ./src/
 COPY public/ ./public/
 COPY server/ ./server/
@@ -15,6 +26,8 @@ COPY index.html vite.config.ts tsconfig.json tsconfig.node.json ./
 
 ENV NODE_ENV=production
 RUN bun run build && bun run build:server
+# Makes the image fail to build when a check fails
+COPY --from=check /app/package.json /tmp/.check-ok
 
 
 ##########################################################

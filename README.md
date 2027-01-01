@@ -41,7 +41,7 @@ bun run dev-server  # API on port 7059
 bun run dev         # Vite, which proxies /api, /countries and /capitals to the API
 ```
 
-Before you push, run `bun run typecheck` and `bun run build`.
+Before you push, run `bun run fmt`, `bun run lint` and `bun run typecheck`. The Docker build runs the three of them too, and fails if one does. The type check of the `.vue` files needs Node.
 
 ### Deploy
 

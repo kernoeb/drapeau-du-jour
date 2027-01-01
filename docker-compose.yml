@@ -8,10 +8,10 @@ services:
     stdin_open: true
     tty: true
     ports:
-      - "14400:3000"
+      - '14400:3000'
     environment:
       - TZ=Europe/Paris
     volumes:
-      - "/etc/timezone:/etc/timezone:ro"
-      - "/etc/localtime:/etc/localtime:ro"
-      - "./dev/daily.json:/app/daily.json:ro"
+      - '/etc/timezone:/etc/timezone:ro'
+      - '/etc/localtime:/etc/localtime:ro'
+      - './dev/daily.json:/app/daily.json:ro'

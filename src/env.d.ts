@@ -1,13 +1,11 @@
 /// <reference types="vite/client" />
 
-declare module '*.vue' {
-  import type { DefineComponent } from 'vue'
-  const component: DefineComponent<object, object, unknown>
-  export default component
-}
+import type { ISourceOptions } from '@tsparticles/engine';
+import type { DefineComponent } from 'vue';
 
-declare module '@tsparticles/vue3' {
-  import type { Plugin } from 'vue'
-  const Particles: Plugin
-  export default Particles
+declare module 'vue' {
+  // `@tsparticles/vue3` registers this component but does not export its type
+  interface GlobalComponents {
+    'vue-particles': DefineComponent<{ id: string; options?: ISourceOptions }>;
+  }
 }

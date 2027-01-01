@@ -102,7 +102,7 @@ const particlesOptions = {
       options: {},
     },
   },
-}
+};
 </script>
 
 <template>
