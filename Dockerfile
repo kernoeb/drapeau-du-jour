@@ -1,4 +1,4 @@
-FROM oven/bun:1.4.4-slim@sha256:1846adf22496bd711036aae8be147e57bdebbaea2e5264e3e0b5af1db187d9a4 AS build
+FROM oven/bun:1.5.0-slim@sha256:87bb0c95059d336a4f0eeb75385e4035a6027e7323ac0d91587c2fa83e44123d AS build
 LABEL maintainer="kernoeb <kernoeb@protonmail.com>"
 
 WORKDIR /app
@@ -18,7 +18,7 @@ RUN bun run build && bun run build:server
 
 
 ##########################################################
-FROM cgr.dev/chainguard/glibc-dynamic:latest@sha256:2827063c9efb4ba971d8621eb75f4e61b8d19850a6293a797df37358cc6f687b
+FROM cgr.dev/chainguard/glibc-dynamic:latest@sha256:3371bb1e032be3728ed6c2d511e1304224e1ab491698b9fb931300801fa84e72
 LABEL maintainer="kernoeb <kernoeb@protonmail.com>"
 
 WORKDIR /app

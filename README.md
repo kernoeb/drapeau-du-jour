@@ -10,7 +10,7 @@
 
 ![Drapeau du jour after a correct answer: the French flag, both answers checked and the result card](public/capture.png)
 
-> Vue 3 + Vite + Tailwind CSS with daisyUI, served by Bun as a single compiled binary
+> Vue 3 + Vite + Tailwind CSS with daisyUI, served by Bun as a single binary compiled ahead of time
 
 ### Before you start
 
@@ -32,7 +32,7 @@ bun scripts/daily-generator.mjs
 
 ### Develop
 
-You need [Bun](https://bun.com) 1.4.4, the version in `.bun-version`.
+You need [Bun](https://bun.com) 1.5.0, the version in `.bun-version`.
 
 ```bash
 bun install
